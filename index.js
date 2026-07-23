@@ -30,12 +30,8 @@ function Recipe() {
     >
       {/* Card 1 */}
       <Card>
-        <img
-          src="image1.jpg"
-          alt="Chicken Noodle Soup"
-          style={{ width: "100%", height: "180px", objectFit: "cover" }}
-        />
-        <div style={{ padding: "15px", background: "#ffd6c9" }}>
+        <img src="image1.jpg" alt="Chicken Noodle Soup" style={{ width: "100%", height: "180px", objectFit: "cover" }} />
+        <div style={{padding: "15px", background: "#ffd6c9"}}>
           <h2>Chicken Noodle Soup</h2>
           <ul>
             <li>2 tablespoons extra virgin olive oil</li>
